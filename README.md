@@ -8,9 +8,14 @@
 
 <p align="center">
   <a href="https://github.com/ishanoshada">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ishanoshada&theme=radical" alt="Al Siam's GitHub Contribution"/>
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ishanoshada&theme=radical" alt="Ishan's GitHub Contribution"/>
   </a>
 
+  <!--
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=ishanoshada&layout=compact)](https://github.com/stats-organization/github-stats-extended)
+-->
+
+  
   <table align="center" border="0">
   <tr>
     <td align="center">
