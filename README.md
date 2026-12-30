@@ -48,6 +48,6 @@
 
 <p align="center">
   <picture>
-    <img alt="github contribution grid dragon animation" src="https://raw.githubusercontent.com/Ishanoshada/Ishanoshada/e7a41ce8d98e43b5f8c41c5a50fce8e3f5ecfa03/svg/dragon-v2.svg">
+    <img alt="github contribution grid dragon animation" src="https://raw.githubusercontent.com/Ishanoshada/Ishanoshada/873f180496b66cd1223858682ff37c8c6b627544/svg/dragon-v2.svg">
   </picture>
 </p>
