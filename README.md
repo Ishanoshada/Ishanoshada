@@ -48,8 +48,6 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid dragon animation" src="https://raw.githubusercontent.com/Ishanoshada/Ishanoshada/e7a41ce8d98e43b5f8c41c5a50fce8e3f5ecfa03/svg/dragon-v2.svg">
   </picture>
 </p>
